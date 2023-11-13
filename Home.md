@@ -1,1 +1,7 @@
-Welcome to the SkyPlebbin wiki!
+# Welcome to the SkyPlebbin wiki!
+
+SkyPlebbin is a Minecraft Skyblock modpack featuring original and custom progression, technology, exploration, bosses and custom mobs, custom structures, and much more. It is a questing modpack with presently 5 chapters of progression and includes patchouli guide books containing valuable hints to assist the player in their progression. Vanilla friendly modpack for players of all levels.
+
+### Voidworld Start
+
+Players start out in the Voidworld dimension on their own sky island. Through progression players will craft, cook, chop, compost, mash, smelt, smoke, and even ferment their way forward, first to the nether, then ultimately onwards to the overworld and end dimensions. This modpack introduces many custom items and blocks that make for an entirely fresh and custom skyblock progression featuring popular mods like Tech Reborn, Farmer's Delight, Mythic Mobs, Datapack Portals, Moog's Mods, Yung's Mods, and Let's Do Vinery as well as game enhancing mods like FTB Quests, Patchouli, Carry On, Jade, JourneyMap, Just Enough Items (JEI), and many more. There are currently upwards of 80 mods included in this modpack including our own custom SkyPlebbin mod that synergizes and makes compatible the various items and resources contained within all mods in the pack. This release has been fully play-tested to ensure 100% of progression is possible without having to use cheats.
