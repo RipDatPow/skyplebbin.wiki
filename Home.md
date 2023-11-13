@@ -1,1 +1,1 @@
-Welcome to the skyplebbin wiki!
+Welcome to the SkyPlebbin wiki!
