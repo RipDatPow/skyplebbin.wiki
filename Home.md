@@ -1,6 +1,6 @@
 # Welcome to the SkyPlebbin wiki!
 
-SkyPlebbin, a Minecraft Skyblock modpack, invites you to embark on a unique adventure featuring original and custom elements such as progression, technology, exploration, challenging bosses, custom mobs, structures, and much more. Designed as a questing modpack, it currently boasts 5 meticulously crafted chapters of progression. The modpack includes Patchouli guide books filled with valuable hints to assist players of all levels in their journey, maintaining a vanilla-friendly experience.
+SkyPlebbin, a Minecraft Skyblock modpack, invites you to embark on a unique adventure featuring original and custom elements such as progression, technology, exploration, challenging bosses, custom mobs, structures, and much more. Designed as a questing modpack, it currently boasts 9 meticulously crafted chapters of progression. The modpack includes Patchouli guide books filled with valuable hints to assist players of all levels in their journey, maintaining a vanilla-friendly experience.
 
 ### Voidworld Start
 
