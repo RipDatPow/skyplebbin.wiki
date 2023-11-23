@@ -8,3 +8,8 @@ When players first arrive in the Nether they are relatively weak, but immediatel
 
 # The Overworld
 
+The overworld takes players through many chapters of technology progression. Iron and Scrap are very important resources and players should just enjoy their many excursions into overworld at this stage, gathering many resources, continuing to scale their sky homes, exploring Overworld structures, and developing some of the early technologies and tools. At this stage players will craft key resources and tools to progress to building more advanced machines and technologies. Soon after, more powerful machines can be built through more advanced resources that can be crafted via these machines. Many rewards can be earned via quests at this stage that reduce excessive grind and keep the player progressing into the advanced "Industrial" machines, which will inevitably serve to reach The End.
+
+# The End
+
+Players are in for some epic exploration of many added End structures, and there's an epic battle with an infamous Dragon. The End is also infamous for it's rare resources. The End provides the player with objectives and resources that provide the progression towards winning the game. Look to the stars!
