@@ -1,6 +1,6 @@
 # Voidworld
 
-Players start in the Voidworld on a sky island where they will harvest and craft their way through early primative technologies to produce essential materials like dirt, sand, clay, and even mossy cobblestone! The first couple of chapters in the modpack's quests take the player through building and furnishing their sky island and working towards building their first portal and portal key to get to the Nether.
+Players start in the Voidworld on a sky island where they will harvest and craft their way through early primative technologies to produce essential materials like dirt, sand, clay, and even mossy cobblestone! The first couple of chapters in the modpack's quests take the player through building and furnishing their sky island and working towards building their first portal - the nether portal - as well as the portal key to get to the Nether.
 
 # The Nether
 
