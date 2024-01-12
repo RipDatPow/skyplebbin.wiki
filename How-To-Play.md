@@ -1,0 +1,10 @@
+- Install the SkyPlebbin modpack on Modrinth
+- In the options menu, increase the RAM to 6GB+
+- Run the modpack
+  - By running the SkyPlebbin modpack, you agree to download the additional files not distributed in this version from Modrinth
+  - This is done on the first run of the pack. After the initial run, restart the modpack in your Modrinth app to start playing SkyPlebbin!
+  - Note: On the first run on the modpack, minecraft will shut down. This is normal and expected due to including additional mod files at runtime. Simply restart Skyplebbin in Modrinth a 2nd time, and enjoy the pack!
+- From the Minecraft splash screen, click Single Player
+- Give your new world a name, then set your 'allow cheats' preference
+- Finally, click 'Create New World' and enjoy SkyPlebbin!
+- Note: Players will start briefly in the overworld, but are immediately teleported to their sky island in the voidworld.
